@@ -34,7 +34,7 @@ export const TEAM_MEMBERS = [
       "بيتعاون مع الفريق على مراجعة القوالب والتأكد إن التعديلات بتظهر للمستخدم بشكل سليم.",
     image:
       "https://lh3.googleusercontent.com/aida/ALJJyrAsju8igj1aUECb2tXiqQUjzjCbr941lzK-UG5NBgWXskqDrJ_liuGP_xyBjBD2Yg6wfgJpMzewGystTv28Pads2fzqKaSMPgpokuM9M0K-_5f-wzeieSwN7cy6nZaFdfX5sZyXTsc2Bib8MNCamyo5y707XfLE62nEoxn-Gtx7jC7ovfEWZYZKCMftk2pOAeOtABz0BDsm0wNxsDXCmPB1A_PTU7Cz9cTLpuxX96eQKcZ6g03916ue",
-    fallbackImage: asset("team/fatma.jpg"),
+    fallbackImage: asset("team/akram.jpeg"),
     socials: [],
   },
   {
@@ -90,7 +90,7 @@ export const TEAM_MEMBERS = [
     synergy: "بتتعاون مع ياسمين على تطوير واجهات الموقع وتحسين تجربة المستخدم.",
     image:
       "https://lh3.googleusercontent.com/aida/ALJJyrCu2Z90TFikghud4qnzcYdrQ2uw5cu3EzzhXZb8Fy45F5dzLNT3vTrQ6g0iDI7-qQK0CiUJZL5Td0TySh1Ub9-1YIB5DqOwZB8iH2HcSLglW6tR1zGFNSfJPMZHRHdG8faBaUUNAwzX3-PZwEv1gJ8Jint4B5UfRboFSvsBtfSqT1glcD8Lse4uim5xWCB0_X8OdbisJxvz_ydDubEpxeqk8VqC7mcmXY6Iam9_JLuQ9H67_aB_PaGKoAY",
-    fallbackImage: asset("team/habiba.svg"),
+    fallbackImage: asset("team/habiba.jpg"),
     socials: [],
   },
   {
@@ -105,13 +105,13 @@ export const TEAM_MEMBERS = [
     description:
       "بنى البنية التحتية وقواعد البيانات والـ APIs اللي شايلة المنصة كلها بأمان وسرعة عالية.",
     story:
-      "أكرم هو المهندس اللي ظبط السيرفرات، قواعد البيانات، وإدارة حسابات المستخدمين والـ CV، عشان كل طلب يتبعت للـ AI يرجع ويتحفظ في أمان تام.",
+      "فاطمة هي المهندسة اللي ظبطت السيرفرات، قواعد البيانات، وإدارة حسابات المستخدمين والـ CV، عشان كل طلب يتبعت للـ AI يرجع ويتحفظ في أمان تام.",
     skills: ["Node.js", "PostgreSQL", "REST APIs", "Cloud Auth"],
     synergy:
       "بيربط قاعدة البيانات والـ AI بالـ Frontend ويضمن إن مفيش حاجة تقع.",
     image:
       "https://lh3.googleusercontent.com/aida/ALJJyrA5jNx6KEKzP5mIet108f9BICAj5owsbttlheSDdRIKb5ieV5k8GzpSQ5cICXEdkB424JUndFOEtJsYJTfnk8CR8AGgZNHRDprAl0OPdtUtRXCjHd87VPkeRPYTBSlpq6waTX1UDOZVJjDWgEnLuwmTXNQqJf9l_xSM6O_E90yfu9Dle3CN2Z2MSTzYlgqgmEt41ejoZ-GueZ3sJ6mOMDaFBbEbwkW5MmosZFo-FLymNEtmFtvikuZ55A",
-    fallbackImage: asset("team/akram.svg"),
+    fallbackImage: asset("team/fatema.jpeg"),
     socials: [],
   },
   {
