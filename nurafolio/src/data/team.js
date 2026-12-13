@@ -90,7 +90,7 @@ export const TEAM_MEMBERS = [
     synergy: "بتتعاون مع ياسمين على تطوير واجهات الموقع وتحسين تجربة المستخدم.",
     image:
       "https://lh3.googleusercontent.com/aida/ALJJyrCu2Z90TFikghud4qnzcYdrQ2uw5cu3EzzhXZb8Fy45F5dzLNT3vTrQ6g0iDI7-qQK0CiUJZL5Td0TySh1Ub9-1YIB5DqOwZB8iH2HcSLglW6tR1zGFNSfJPMZHRHdG8faBaUUNAwzX3-PZwEv1gJ8Jint4B5UfRboFSvsBtfSqT1glcD8Lse4uim5xWCB0_X8OdbisJxvz_ydDubEpxeqk8VqC7mcmXY6Iam9_JLuQ9H67_aB_PaGKoAY",
-    fallbackImage: asset("team/habiba.jpg"),
+    fallbackImage: asset("team/habiba.jpeg"),
     socials: [],
   },
   {
