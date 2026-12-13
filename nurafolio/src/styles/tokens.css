@@ -1,0 +1,76 @@
+/* =============================================================================
+   DESIGN TOKENS — extracted 1:1 from the NuraFolio design file
+   ========================================================================== */
+:root {
+  /* colour */
+  --primary: #22d3ee;
+  --on-primary: #001f25;
+  --primary-container: #00363e;
+  --on-primary-container: #a2eeff;
+  --secondary: #0c8ce9;
+  --on-secondary: #001d36;
+  --surface: #090d1a;
+  --surface-low: #0e162a;
+  --surface-container: #111b35;
+  --surface-high: #172242;
+  --on-surface: #e9ecef;
+  --on-surface-variant: #929baf;
+  --outline: #2c303e;
+  --outline-variant: #1e293b;
+  --error: #ff5449;
+
+  --primary-rgb: 34 211 238;
+  --secondary-rgb: 12 140 233;
+  --surface-rgb: 9 13 26;
+  --low-rgb: 14 22 42;
+  --container-rgb: 17 27 53;
+  --variant-rgb: 30 41 59;
+
+  /* radius */
+  --r-sm: 6px;
+  --r: 12px;
+  --r-md: 16px;
+  --r-lg: 20px;
+  --r-xl: 24px;
+
+  /* fonts */
+  --font-display: 'Cairo', 'Tajawal', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Tajawal', 'Cairo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Source Code Pro', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* motion */
+  --ease-state: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* layout */
+  --header-h: 64px;
+  --section-y: 96px;
+  --page-x: 24px;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --section-y: 64px;
+    --page-x: 16px;
+  }
+}
+
+/* -- Type scale (mobile-first; desktop sizes from the design) ---------------- */
+.t-display-lg { font: 800 32px/42px var(--font-display); }
+.t-display-md { font: 700 28px/36px var(--font-display); }
+.t-headline-lg { font: 700 26px/34px var(--font-display); }
+.t-headline-md { font: 700 28px/38px var(--font-display); }
+.t-title-lg { font: 700 22px/30px var(--font-display); }
+.t-title-md { font: 700 18px/26px var(--font-display); }
+.t-body-lg { font: 400 18px/30px var(--font-body); }
+.t-body-md { font: 400 16px/26px var(--font-body); }
+.t-body-sm { font: 400 14px/22px var(--font-body); }
+.t-label-lg { font: 700 14px/20px var(--font-body); }
+.t-label-sm { font: 500 12px/16px var(--font-body); }
+.t-mono-sm { font: 500 12px/16px var(--font-mono); letter-spacing: 0.5px; }
+
+@media (min-width: 768px) {
+  .t-display-lg { font-size: 56px; line-height: 68px; }
+  .t-display-md { font-size: 44px; line-height: 54px; }
+  .t-headline-lg { font-size: 36px; line-height: 46px; }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 64 400 416" role="img" aria-label="Habiba">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#172242"/><stop offset="1" stop-color="#0E162A"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="38%" r="55%"><stop offset="0" stop-color="#22D3EE" stop-opacity=".38"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#0b1020"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#929BAF" fill-opacity=".14"/></pattern>
+</defs>
+<rect width="400" height="480" fill="url(#bg)"/><rect width="400" height="480" fill="url(#dots)"/><rect width="400" height="480" fill="url(#glow)"/>
+<circle cx="200" cy="210" r="150" fill="none" stroke="#22D3EE" stroke-opacity=".25" stroke-dasharray="4 8"/>
+<circle cx="200" cy="64" r="34" fill="#1d1420"/><path d="M124 236C114 130 152 86 200 86s86 44 76 150c-2 20-6 34-12 44l-128 0c-6-10-10-24-12-44z" fill="#1d1420"/>
+<path d="M38 480C54 392 128 352 200 352s146 40 162 128z" fill="url(#cloth)"/>
+<path d="M150 356c14 26 36 40 50 40s36-14 50-40" fill="none" stroke="#22D3EE" stroke-width="3" stroke-opacity=".8" stroke-linecap="round"/>
+<rect x="172" y="296" width="56" height="70" rx="22" fill="#c28b66"/>
+<ellipse cx="200" cy="240" rx="70" ry="86" fill="#d9a27c"/>
+<ellipse cx="131" cy="248" rx="9" ry="16" fill="#d9a27c"/><ellipse cx="269" cy="248" rx="9" ry="16" fill="#d9a27c"/>
+<path d="M128 224C128 150 160 108 204 108c44 0 70 36 68 84-34-6-64-26-82-54-12 34-34 64-62 86z" fill="#1d1420"/>
+<ellipse cx="172" cy="244" rx="7" ry="8.5" fill="#1b1f2e"/><ellipse cx="228" cy="244" rx="7" ry="8.5" fill="#1b1f2e"/>
+<circle cx="174.5" cy="241" r="2.2" fill="#fff" fill-opacity=".85"/><circle cx="230.5" cy="241" r="2.2" fill="#fff" fill-opacity=".85"/>
+<path d="M157 222q15-9 30-1M213 221q15-8 30 1" stroke="#1d1420" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M200 252q-4 22 4 28" stroke="#c28b66" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M174 284q26 22 52 0" stroke="#a8483f" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+</svg>
