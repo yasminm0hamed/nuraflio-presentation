@@ -111,7 +111,7 @@ export const TEAM_MEMBERS = [
       "بيربط قاعدة البيانات والـ AI بالـ Frontend ويضمن إن مفيش حاجة تقع.",
     image:
       "https://lh3.googleusercontent.com/aida/ALJJyrA5jNx6KEKzP5mIet108f9BICAj5owsbttlheSDdRIKb5ieV5k8GzpSQ5cICXEdkB424JUndFOEtJsYJTfnk8CR8AGgZNHRDprAl0OPdtUtRXCjHd87VPkeRPYTBSlpq6waTX1UDOZVJjDWgEnLuwmTXNQqJf9l_xSM6O_E90yfu9Dle3CN2Z2MSTzYlgqgmEt41ejoZ-GueZ3sJ6mOMDaFBbEbwkW5MmosZFo-FLymNEtmFtvikuZ55A",
-    fallbackImage: asset("team/fatema.jpeg"),
+    fallbackImage: asset("team/fatma.jpeg"),
     socials: [],
   },
   {
