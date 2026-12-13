@@ -62,7 +62,7 @@ export const TEAM_MEMBERS = [
     synergy: "بتتعاون مع حبيبة على تطوير الـ Frontend وتحسين تجربة المستخدم.",
     image:
       "https://lh3.googleusercontent.com/aida/ALJJyrCKW_0zZb1-zB9ZBH8lCYtINt7S46Fac2z5EIadatrjizexzjVzHoUZbRud2fHQFHom6KVJYCGFt9ZkbLcFSODvQridNx46Qbz0KfVKijGmxx8oGAqtYKDOQmmA6SSENlIPXE40KlwmFSCbvi9kVwaBDfolEJDVcdFkcDpNNLcUhYGxaxxb7CiASGJNa37UIXdHMPDfPOOQo9ktQjK0XTl-DvvB1vupYxY1SvjXCDFoSub5R9p2APjnojc",
-    fallbackImage: asset("team/yasmin.jpg"),
+    fallbackImage: asset("team/yasmin.jpeg"),
     socials: [],
   },
   {
