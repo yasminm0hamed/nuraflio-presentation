@@ -60,7 +60,7 @@ export default function MobileDrawer({ open, onClose, active }) {
                 </motion.a>
               ))}
               <motion.a
-                href="#final-cta"
+                href="http://localhost:5173/"
                 className="btn btn--primary drawer__cta"
                 onClick={go('final-cta')}
                 initial={{ opacity: 0, y: 12 }}
